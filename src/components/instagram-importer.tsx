@@ -420,12 +420,12 @@ export function InstagramImporter({
             <section className="instagram-import-section content-wrap">
               <div className="admin-section-heading">
                 <div>
-                  <p className="eyebrow">PUBLICAÇÕES DA CONTA</p>
+                  <p className="eyebrow">INSTAGRAM · PUBLICAÇÕES DA CONTA</p>
                   <h2>Escolha o que importar.</h2>
                 </div>
                 {selectedIds.length > 0 && (
                   <button type="button" className="button button-dark" onClick={importSelected} disabled={pending}>
-                    {pending ? "Importando..." : `Criar ${selectedIds.length} rascunho${selectedIds.length === 1 ? "" : "s"}`}
+                    {pending ? "Importando..." : "Importar publicações"}
                   </button>
                 )}
               </div>
